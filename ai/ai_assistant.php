@@ -11,7 +11,7 @@ if ($message == "") {
     exit;
 }
 
-$API_KEY = "your key";
+$API_KEY = "AQ.Ab8RN6JYgJUlXAWBYRsO8LKn016r8JUwRMgTXnV8upAyk2AvCA";
 
 $url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent?key=".$API_KEY;
 
